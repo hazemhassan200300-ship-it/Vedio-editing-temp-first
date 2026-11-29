@@ -1,0 +1,690 @@
+{
+ "title": "أسبوع مصيف من غير تمرين",
+ "source": "videos/hazem-beach/clean.mp4",
+ "storyStartMs": 1550,
+ "storyEndMs": 45000,
+ "zoomCycle": [
+  1.0,
+  1.12,
+  1.0,
+  1.16
+ ],
+ "zoomTransitionsAtMs": [
+  24300,
+  37320
+ ],
+ "hook": {
+  "text": "أسبوع كامل من غير تمرين؟! 😳",
+  "sub": "وأنا في أول جرعة 💉",
+  "clip": {
+   "startMs": 37320,
+   "endMs": 39920
+  }
+ },
+ "punches": [
+  {
+   "atMs": 6620,
+   "holdMs": 600,
+   "amount": 0.08
+  },
+  {
+   "atMs": 17220,
+   "holdMs": 800,
+   "amount": 0.12
+  },
+  {
+   "atMs": 18600,
+   "holdMs": 1000,
+   "amount": 0.08
+  },
+  {
+   "atMs": 26320,
+   "holdMs": 800,
+   "amount": 0.1
+  },
+  {
+   "atMs": 31320,
+   "holdMs": 900,
+   "amount": 0.14
+  },
+  {
+   "atMs": 38580,
+   "holdMs": 1100,
+   "amount": 0.14
+  },
+  {
+   "atMs": 44300,
+   "holdMs": 600,
+   "amount": 0.08
+  }
+ ],
+ "stickers": [
+  {
+   "atMs": 4400,
+   "durMs": 1300,
+   "emoji": "🏖️",
+   "text": "مصيف مع العيلة",
+   "color": "#0891B2"
+  },
+  {
+   "atMs": 17220,
+   "durMs": 1600,
+   "emoji": "🔥",
+   "text": "الاستريك",
+   "color": "#F97316"
+  },
+  {
+   "atMs": 24840,
+   "durMs": 1600,
+   "emoji": "💉",
+   "text": "أول جرعة",
+   "color": "#2563EB"
+  },
+  {
+   "atMs": 30860,
+   "durMs": 1400,
+   "emoji": "❤️",
+   "text": "بعزّه جداً",
+   "color": "#E11D48"
+  },
+  {
+   "atMs": 38580,
+   "durMs": 1600,
+   "emoji": "❌",
+   "text": "مفيش تمرين",
+   "color": "#DC2626"
+  }
+ ],
+ "cards": [
+  {
+   "atMs": 35380,
+   "durMs": 1800,
+   "label": "مدة المصيف",
+   "value": "7 أيام",
+   "emoji": "⏳"
+  }
+ ],
+ "broll": [],
+ "endCard": {
+  "text": "تابع الجزء الجاي 👀",
+  "durMs": 2600
+ },
+ "thumbnail": {
+  "frameMs": 38700,
+  "lines": [
+   "أسبوع",
+   "من غير تمرين!"
+  ],
+  "highlight": 1
+ },
+ "words": [
+  {
+   "text": "قريب",
+   "startMs": 0,
+   "endMs": 140
+  },
+  {
+   "text": "جداً",
+   "startMs": 140,
+   "endMs": 420
+  },
+  {
+   "text": "جداً",
+   "startMs": 420,
+   "endMs": 720
+  },
+  {
+   "text": "عليا",
+   "startMs": 720,
+   "endMs": 900
+  },
+  {
+   "text": "لأنه",
+   "startMs": 1550,
+   "endMs": 2280
+  },
+  {
+   "text": "أنا",
+   "startMs": 2280,
+   "endMs": 3250
+  },
+  {
+   "text": "طلعت",
+   "startMs": 4140,
+   "endMs": 4400
+  },
+  {
+   "text": "مصيف",
+   "startMs": 4400,
+   "endMs": 4820
+  },
+  {
+   "text": "مع",
+   "startMs": 4820,
+   "endMs": 5540
+  },
+  {
+   "text": "العيلة",
+   "startMs": 5540,
+   "endMs": 6140
+  },
+  {
+   "text": "آه",
+   "startMs": 6140,
+   "endMs": 6620,
+   "filler": true
+  },
+  {
+   "text": "حمايا",
+   "startMs": 6620,
+   "endMs": 6960,
+   "emphasis": true
+  },
+  {
+   "text": "كلمني",
+   "startMs": 6960,
+   "endMs": 7500
+  },
+  {
+   "text": "وقال",
+   "startMs": 7500,
+   "endMs": 7800
+  },
+  {
+   "text": "لي",
+   "startMs": 7800,
+   "endMs": 7980
+  },
+  {
+   "text": "تعالى",
+   "startMs": 7980,
+   "endMs": 8380
+  },
+  {
+   "text": "يا حازم",
+   "startMs": 8380,
+   "endMs": 8760
+  },
+  {
+   "text": "نطلع",
+   "startMs": 8760,
+   "endMs": 9180
+  },
+  {
+   "text": "ومش",
+   "startMs": 9180,
+   "endMs": 9560,
+   "filler": true
+  },
+  {
+   "text": "عارف",
+   "startMs": 9560,
+   "endMs": 9780,
+   "filler": true
+  },
+  {
+   "text": "كده",
+   "startMs": 9780,
+   "endMs": 10040,
+   "filler": true
+  },
+  {
+   "text": "وكده",
+   "startMs": 10040,
+   "endMs": 10690,
+   "filler": true
+  },
+  {
+   "text": "وطبعاً",
+   "startMs": 11030,
+   "endMs": 11880
+  },
+  {
+   "text": "قلت",
+   "startMs": 11880,
+   "endMs": 12100
+  },
+  {
+   "text": "له",
+   "startMs": 12100,
+   "endMs": 12200
+  },
+  {
+   "text": "بلاش",
+   "startMs": 12200,
+   "endMs": 12660
+  },
+  {
+   "text": "ومش",
+   "startMs": 12660,
+   "endMs": 13200,
+   "filler": true
+  },
+  {
+   "text": "عارف",
+   "startMs": 13200,
+   "endMs": 13620,
+   "filler": true
+  },
+  {
+   "text": "وبتاع",
+   "startMs": 13620,
+   "endMs": 14240,
+   "filler": true
+  },
+  {
+   "text": "هبوّظ",
+   "startMs": 14240,
+   "endMs": 15100,
+   "emphasis": true
+  },
+  {
+   "text": "يعني",
+   "startMs": 15100,
+   "endMs": 15580,
+   "filler": true
+  },
+  {
+   "text": "أنا",
+   "startMs": 15580,
+   "endMs": 15740
+  },
+  {
+   "text": "بيني",
+   "startMs": 15740,
+   "endMs": 16280
+  },
+  {
+   "text": "طبعاً",
+   "startMs": 16280,
+   "endMs": 16480
+  },
+  {
+   "text": "وبين",
+   "startMs": 16480,
+   "endMs": 16640
+  },
+  {
+   "text": "نفسي",
+   "startMs": 16640,
+   "endMs": 16920
+  },
+  {
+   "text": "هبوّظ",
+   "startMs": 16920,
+   "endMs": 17220,
+   "emphasis": true
+  },
+  {
+   "text": "الاستريك",
+   "startMs": 17220,
+   "endMs": 17920,
+   "emphasis": true
+  },
+  {
+   "text": "أو",
+   "startMs": 17920,
+   "endMs": 18240
+  },
+  {
+   "text": "هبوّظ",
+   "startMs": 18240,
+   "endMs": 18600,
+   "emphasis": true
+  },
+  {
+   "text": "الالتزام",
+   "startMs": 18600,
+   "endMs": 19940,
+   "emphasis": true
+  },
+  {
+   "text": "اللي",
+   "startMs": 19940,
+   "endMs": 20120
+  },
+  {
+   "text": "أنا",
+   "startMs": 20120,
+   "endMs": 20240
+  },
+  {
+   "text": "عامله",
+   "startMs": 20240,
+   "endMs": 20560
+  },
+  {
+   "text": "في",
+   "startMs": 20560,
+   "endMs": 21460
+  },
+  {
+   "text": "الفترة",
+   "startMs": 21460,
+   "endMs": 21940
+  },
+  {
+   "text": "دي",
+   "startMs": 21940,
+   "endMs": 22160
+  },
+  {
+   "text": "وأنا",
+   "startMs": 22160,
+   "endMs": 23400
+  },
+  {
+   "text": "خلاص",
+   "startMs": 23400,
+   "endMs": 23780
+  },
+  {
+   "text": "لسه",
+   "startMs": 23780,
+   "endMs": 23980
+  },
+  {
+   "text": "ابتديت",
+   "startMs": 23980,
+   "endMs": 24320
+  },
+  {
+   "text": "في",
+   "startMs": 24320,
+   "endMs": 24460
+  },
+  {
+   "text": "أول",
+   "startMs": 24460,
+   "endMs": 24840
+  },
+  {
+   "text": "جرعة",
+   "startMs": 24840,
+   "endMs": 25620,
+   "emphasis": true
+  },
+  {
+   "text": "من",
+   "startMs": 25620,
+   "endMs": 25780
+  },
+  {
+   "text": "جرعات",
+   "startMs": 25780,
+   "endMs": 26320
+  },
+  {
+   "text": "محسنات",
+   "startMs": 26320,
+   "endMs": 26940,
+   "emphasis": true
+  },
+  {
+   "text": "الأداء",
+   "startMs": 26940,
+   "endMs": 27220,
+   "emphasis": true
+  },
+  {
+   "text": "ولكن",
+   "startMs": 27220,
+   "endMs": 27780
+  },
+  {
+   "text": "هو",
+   "startMs": 27780,
+   "endMs": 27920
+  },
+  {
+   "text": "أصرّ",
+   "startMs": 27920,
+   "endMs": 28260
+  },
+  {
+   "text": "وزعل",
+   "startMs": 28260,
+   "endMs": 29240
+  },
+  {
+   "text": "وبتاعه",
+   "startMs": 29240,
+   "endMs": 29640,
+   "filler": true
+  },
+  {
+   "text": "والراجل",
+   "startMs": 29640,
+   "endMs": 29920
+  },
+  {
+   "text": "ده",
+   "startMs": 29920,
+   "endMs": 30040
+  },
+  {
+   "text": "بصراحة",
+   "startMs": 30040,
+   "endMs": 30520
+  },
+  {
+   "text": "أنا",
+   "startMs": 30520,
+   "endMs": 30860
+  },
+  {
+   "text": "بعزّه",
+   "startMs": 30860,
+   "endMs": 31320,
+   "emphasis": true
+  },
+  {
+   "text": "جداً",
+   "startMs": 31320,
+   "endMs": 31600,
+   "emphasis": true
+  },
+  {
+   "text": "جداً",
+   "startMs": 31600,
+   "endMs": 31940,
+   "emphasis": true
+  },
+  {
+   "text": "جداً",
+   "startMs": 31940,
+   "endMs": 32240,
+   "emphasis": true
+  },
+  {
+   "text": "فهو",
+   "startMs": 32240,
+   "endMs": 32520
+  },
+  {
+   "text": "لما",
+   "startMs": 32520,
+   "endMs": 32640
+  },
+  {
+   "text": "بيطلب",
+   "startMs": 32640,
+   "endMs": 32920
+  },
+  {
+   "text": "مني",
+   "startMs": 32920,
+   "endMs": 33140
+  },
+  {
+   "text": "حاجة",
+   "startMs": 33140,
+   "endMs": 33420
+  },
+  {
+   "text": "ما",
+   "startMs": 33420,
+   "endMs": 33520
+  },
+  {
+   "text": "أقدرش",
+   "startMs": 33520,
+   "endMs": 33780
+  },
+  {
+   "text": "أقول",
+   "startMs": 33780,
+   "endMs": 33960
+  },
+  {
+   "text": "له",
+   "startMs": 33960,
+   "endMs": 34060
+  },
+  {
+   "text": "لأ",
+   "startMs": 34060,
+   "endMs": 34160,
+   "emphasis": true
+  },
+  {
+   "text": "وقلت",
+   "startMs": 34160,
+   "endMs": 34560
+  },
+  {
+   "text": "له",
+   "startMs": 34560,
+   "endMs": 34620
+  },
+  {
+   "text": "أنا",
+   "startMs": 34620,
+   "endMs": 34760
+  },
+  {
+   "text": "مصيّف",
+   "startMs": 34760,
+   "endMs": 35380
+  },
+  {
+   "text": "لمدة",
+   "startMs": 35380,
+   "endMs": 36160
+  },
+  {
+   "text": "أسبوع",
+   "startMs": 36160,
+   "endMs": 36940,
+   "emphasis": true
+  },
+  {
+   "text": "وطبعاً",
+   "startMs": 37320,
+   "endMs": 37660
+  },
+  {
+   "text": "أنا",
+   "startMs": 37660,
+   "endMs": 37920
+  },
+  {
+   "text": "في",
+   "startMs": 37920,
+   "endMs": 38040
+  },
+  {
+   "text": "الأسبوع",
+   "startMs": 38040,
+   "endMs": 38400
+  },
+  {
+   "text": "ده",
+   "startMs": 38400,
+   "endMs": 38580
+  },
+  {
+   "text": "مش",
+   "startMs": 38580,
+   "endMs": 39280,
+   "emphasis": true
+  },
+  {
+   "text": "بتمرن",
+   "startMs": 39280,
+   "endMs": 39920,
+   "emphasis": true
+  },
+  {
+   "text": "لأن",
+   "startMs": 39920,
+   "endMs": 40140
+  },
+  {
+   "text": "أنا",
+   "startMs": 40140,
+   "endMs": 40360
+  },
+  {
+   "text": "مصيّف",
+   "startMs": 40360,
+   "endMs": 40740
+  },
+  {
+   "text": "أنا",
+   "startMs": 40740,
+   "endMs": 41580
+  },
+  {
+   "text": "رايح",
+   "startMs": 41580,
+   "endMs": 42540
+  },
+  {
+   "text": "أريّح دماغي",
+   "startMs": 42540,
+   "endMs": 42900
+  },
+  {
+   "text": "والكلام",
+   "startMs": 42900,
+   "endMs": 43240
+  },
+  {
+   "text": "ده",
+   "startMs": 43240,
+   "endMs": 43340
+  },
+  {
+   "text": "كله",
+   "startMs": 43340,
+   "endMs": 43680
+  },
+  {
+   "text": "وهقول",
+   "startMs": 43680,
+   "endMs": 44060
+  },
+  {
+   "text": "لكم",
+   "startMs": 44060,
+   "endMs": 44180
+  },
+  {
+   "text": "أنا",
+   "startMs": 44180,
+   "endMs": 44300
+  },
+  {
+   "text": "طقوسي",
+   "startMs": 44300,
+   "endMs": 44680,
+   "emphasis": true
+  },
+  {
+   "text": "في",
+   "startMs": 44680,
+   "endMs": 44820
+  }
+ ]
+}

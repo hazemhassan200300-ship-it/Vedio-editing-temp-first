@@ -1,54 +1,15 @@
-# Remotion video
+# مونتاج الفيديوهات — قالب Remotion
 
-<p align="center">
-  <a href="https://github.com/remotion-dev/logo">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://github.com/remotion-dev/logo/raw/main/animated-logo-banner-dark.apng">
-      <img alt="Animated Remotion Logo" src="https://github.com/remotion-dev/logo/raw/main/animated-logo-banner-light.gif">
-    </picture>
-  </a>
-</p>
+قالب ثابت لمونتاج فيديوهات التيك توك والريلز بنفس الشكل كل مرة.
 
-Welcome to your Remotion project!
+- **البراند** (الاسم، اليوزر، اللوجو، الألوان، الموسيقى): `src/brand.ts`
+- **كل فيديو**: ملف `edits/<id>/edit.source.json` (الكلام، الهوك، الستيكرات، الكروت...)
+- **خطوات العمل** بالتفصيل: `CLAUDE.md`
 
-## Commands
-
-**Install Dependencies**
-
-```console
-npm i --loglevel=error
+```bash
+npm i
+python3 scripts/prepare.py my-video.mp4 my-video   # تنضيف الصوت + تفريغ الكلام
+# اكتب edits/my-video/edit.source.json
+python3 scripts/build_edit.py my-video             # القص
+scripts/render.sh my-video                         # 9:16 + 1:1 + صورة الغلاف
 ```
-
-**Start Preview**
-
-```console
-npm run dev
-```
-
-**Render video**
-
-```console
-npx remotion render
-```
-
-**Upgrade Remotion**
-
-```console
-npx remotion upgrade
-```
-
-## Docs
-
-Get started with Remotion by reading the [fundamentals page](https://www.remotion.dev/docs/the-fundamentals).
-
-## Help
-
-We provide help on our [Discord server](https://discord.gg/6VzzNDwUwV).
-
-## Issues
-
-Found an issue with Remotion? [File an issue here](https://github.com/remotion-dev/remotion/issues/new).
-
-## License
-
-Note that for some entities a company license is needed. [Read the terms here](https://github.com/remotion-dev/remotion/blob/main/LICENSE.md).
