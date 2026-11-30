@@ -8,6 +8,7 @@ export type EditData = {
   id: string;
   title: string;
   source: string; // path inside public/
+  voice?: string; // pre-cut voice track with micro-fades at every cut (built by build_edit.py)
   hook?: {text: string; sub?: string; clip?: {startMs: number; endMs: number}};
   segments: Segment[];
   captions: EditCaption[];
