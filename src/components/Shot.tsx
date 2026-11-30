@@ -14,7 +14,8 @@ export const ShotVideo: React.FC<{
   readonly transition?: 'zoom';
   readonly punches: EditData['punches'];
   readonly videoTop: number;
-}> = ({src, zoom, trimBefore, transition, punches, videoTop}) => {
+  readonly muted?: boolean;
+}> = ({src, zoom, trimBefore, transition, punches, videoTop, muted}) => {
   const frame = useCurrentFrame();
   const {fps, width} = useVideoConfig();
   const ms = (frame / fps) * 1000;
@@ -53,6 +54,7 @@ export const ShotVideo: React.FC<{
       <Video
         src={staticFile(src)}
         objectFit="cover"
+        muted={muted}
         style={{width: '100%', height: '100%'}}
         effects={[colorCorrection(brand.grade), vignette({})]}
       />

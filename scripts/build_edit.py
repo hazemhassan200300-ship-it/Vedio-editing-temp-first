@@ -78,6 +78,37 @@ captions = [{'text': ' ' + w['text'], 'startMs': w['startMs'], 'endMs': w['endMs
 
 edit = {k: v for k, v in spec.items() if k not in ('words', 'storyStartMs', 'storyEndMs', 'zoomCycle', 'zoomTransitionsAtMs')}
 edit.update(id=vid, segments=out_segments, captions=captions)
+
+# Voice track: one continuous audio file for the whole cut, with a short fade at every real cut.
+# Playing each shot's own audio gives hard cuts, and a hard cut in the middle of a waveform makes an
+# audible pop/click. Contiguous sub-shots are merged so only real jumps get a fade.
+FPS = 30
+F = lambda ms: round(ms / 1000 * FPS)
+pieces = []
+if spec.get('hook', {}).get('clip'):
+    pieces.append([F(spec['hook']['clip']['startMs']), F(spec['hook']['clip']['endMs'])])
+for s in out_segments:
+    a, b = F(s['startMs']), F(s['endMs'])
+    if b <= a:
+        continue
+    if len(pieces) > (1 if spec.get('hook', {}).get('clip') else 0) and pieces[-1][1] == a:
+        pieces[-1][1] = b
+    else:
+        pieces.append([a, b])
+FADE_IN, FADE_OUT = 0.015, 0.025  # seconds; micro-fades remove the click without being heard
+parts = []
+for k, (a, b) in enumerate(pieces):
+    st, en = a / FPS, b / FPS
+    d = en - st
+    parts.append(f'[0:a]atrim=start={st:.4f}:end={en:.4f},asetpts=PTS-STARTPTS,'
+                 f'afade=t=in:st=0:d={min(FADE_IN, d / 3):.4f},afade=t=out:st={max(0, d - FADE_OUT):.4f}:d={min(FADE_OUT, d / 3):.4f}[a{k}]')
+graph = ';'.join(parts) + ';' + ''.join(f'[a{k}]' for k in range(len(pieces))) + f'concat=n={len(pieces)}:v=0:a=1[out]'
+voice_rel = f'audio/{vid}.wav'
+os.makedirs(os.path.join(ROOT, 'public', 'audio'), exist_ok=True)
+import subprocess
+subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', os.path.join(ROOT, 'public', spec['source']), '-filter_complex', graph,
+                '-map', '[out]', '-ar', '48000', '-ac', '2', os.path.join(ROOT, 'public', voice_rel)], check=True)
+edit['voice'] = voice_rel
 dst = os.path.join(ROOT, 'src', 'edits', f'{vid}.json')
 json.dump(edit, open(dst, 'w'), ensure_ascii=False, indent=1)
 story = sum(b - a for a, b in segments)

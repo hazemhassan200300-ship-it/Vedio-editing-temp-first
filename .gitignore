@@ -8,5 +8,6 @@ out
 
 # media (large)
 public/videos/
+public/audio/
 out/
 __pycache__/

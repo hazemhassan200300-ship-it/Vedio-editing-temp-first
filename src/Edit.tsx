@@ -46,7 +46,7 @@ export const Edit: React.FC<EditProps> = ({editId}) => {
       {/* Footage: hook clip (cold open) followed by the story cut list */}
       {tl.shots.map((s) => (
         <Sequence key={s.key} name={s.isHook ? 'Hook clip' : `Shot ${s.key}`} from={s.from} trimBefore={s.trimBefore} durationInFrames={s.dur}>
-          <ShotVideo src={edit.source} zoom={s.zoom} trimBefore={s.trimBefore} transition={s.transition} punches={edit.punches} videoTop={L.videoTop} />
+          <ShotVideo src={edit.source} zoom={s.zoom} trimBefore={s.trimBefore} transition={s.transition} punches={edit.punches} videoTop={L.videoTop} muted={Boolean(edit.voice)} />
         </Sequence>
       ))}
 
@@ -55,6 +55,9 @@ export const Edit: React.FC<EditProps> = ({editId}) => {
           <BRoll src={b.src} kind={b.kind} />
         </Sequence>
       ))}
+
+      {/* One continuous voice track with micro-fades at the cuts (no pops). */}
+      {edit.voice ? <Audio name="Voice" src={staticFile(edit.voice)} /> : null}
 
       <Captions captions={edit.captions} timeline={tl} bottom={L.captionBottom} s={L.s} />
 

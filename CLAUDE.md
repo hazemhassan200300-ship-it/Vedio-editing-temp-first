@@ -29,20 +29,40 @@ defined in `src/brand.ts`. One video = one edit file.
 
 3. **Build the cut list**: `python3 scripts/build_edit.py <id>` → `src/edits/<id>.json`
    (removes pauses + fillers, splits long takes into ~3 s sub-shots with alternating zoom).
-   Register the new JSON in `src/edits/index.ts`.
+   It also writes `public/audio/<id>.wav`: one continuous voice track with micro-fades at every cut
+   (see "Audio cuts" below). Register the new JSON in `src/edits/index.ts`.
 
 4. **Check** a few frames (hook, each sticker/card, end card) with
    `npx remotion still Vertical out/check.png --frame=N --props='{"editId":"<id>"}' --scale=0.4`.
    Captions must not cover the face; stickers must not overlap captions.
 
-5. **Render**: `scripts/render.sh <id>` → `out/<id>-vertical.mp4` (9:16), `out/<id>-square.mp4` (1:1),
+5. **Render**: test runs / first review → `scripts/render.sh <id> --draft` (9:16 only, half resolution, a few minutes).
+   Final: `scripts/render.sh <id>` → `out/<id>-vertical.mp4` (9:16), `out/<id>-square.mp4` (1:1),
    `out/<id>-thumbnail.png`.
 
 ## Rendering environment notes
 - Remotion needs its own Chrome Headless Shell (H.264 decoding): `NODE_USE_ENV_PROXY=1 npx remotion browser ensure`
   (needs remotion.media allowed). Playwright's Chromium cannot decode the footage.
 - Fonts are local (`public/fonts`, Cairo) because the render browser does not trust the proxy CA for Google Fonts.
+- If remotion.media is blocked, point `REMOTION_BROWSER` at an installed Chrome for Testing (same major version as
+  Remotion's headless shell). It cannot decode H.264/HEVC: re-encode the source to VP9 WebM and use that as `source`.
+  Its WebGL effects may fail too (blank footage); check one still before a full render.
+- If huggingface.co is blocked, any faster-whisper CTranslate2 model works with `prepare.py` (quality drops with
+  smaller models: proofread every word).
 - `remotion.config.ts` uses the `swangle` (software) WebGL renderer for the color-grade effects; there is no GPU.
+
+## Audio cuts (no pops / clicks)
+- A **hard cut** in the middle of the waveform makes an audible **pop/click**. Never let each shot play its own
+  audio: the footage is muted and the voice comes from `public/audio/<id>.wav`, built by `build_edit.py`
+  with a micro-fade (15 ms in, 25 ms out) on every real cut; contiguous sub-shots are merged so they get no fade.
+- Keep `PAD` (breathing room around speech) at >= 70 ms so cuts land in silence, not inside a word.
+- If you change the cut list by hand, re-run `build_edit.py` so the voice track matches the video.
+
+## Podcast / long horizontal footage
+- The template is for 9:16 shorts. For a long horizontal podcast, pick 30–60 s clips (one edit id per clip),
+  cut each clip out of `clean.mp4` and crop it to 9:16 around the speaker's face before writing the edit file.
+- Keep source time = clip time (each clip gets its own `public/videos/<clip-id>/clean.mp4`).
+- Avoid clips that give drug dosages or medical instructions; platforms take them down.
 
 ## Layout rules
 - 1080x1920: captions `bottom: 280`, stickers/cards around y=1270, top safe area 200 px.
